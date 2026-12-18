@@ -1,0 +1,6 @@
+{
+  "name": "Mujtaba Alam Admin Dashboard",
+  "description": "Private portfolio admin dashboard for Mujtaba Alam — Founder, AI Engineer & AI Researcher. Real-time Firestore management for orders, update requests, clients, messages, and coupons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
